@@ -1,0 +1,9 @@
+{
+    "risk_score": 0.27,
+    "severity": "LOW",
+    "complexity": 9.0,
+    "vulnerabilities": [],
+    "smells": [],
+    "report": "CODE SECURITY ANALYSIS REPORT\n----------------------------------\n\nRisk Score : 0.27\nSeverity   : LOW\nComplexity : 9.0\n\nDetected Vulnerabilities:\nNone\n\nCode Smells:\nNone\n\nRecommendation:\nReview high complexity functions and remove risky patterns such as eval() or hardcoded secrets.",
+    "timestamp": "20260407_220436"
+}

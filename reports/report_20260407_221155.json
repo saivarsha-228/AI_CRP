@@ -1,0 +1,12 @@
+{
+    "risk_score": 0.83,
+    "severity": "HIGH",
+    "complexity": 11.0,
+    "vulnerabilities": [
+        "INJECTION_VECTOR",
+        "SENSITIVE_DATA"
+    ],
+    "smells": [],
+    "report": "CODE SECURITY ANALYSIS REPORT\n----------------------------------\n\nRisk Score : 0.83\nSeverity   : HIGH\nComplexity : 11.0\n\nDetected Vulnerabilities:\nINJECTION_VECTOR, SENSITIVE_DATA\n\nCode Smells:\nNone\n\nRecommendation:\nReview high complexity functions and remove risky patterns such as eval() or hardcoded secrets.",
+    "timestamp": "20260407_221155"
+}
